@@ -60,7 +60,7 @@ export default function ProcessingUnitsSection() {
           <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
             <div className="lg:col-span-7 relative aspect-[16/10] lg:aspect-auto lg:h-[400px] bg-black/10 overflow-hidden">
               <Image
-                src="/images/processing-facility-hub.jpg"
+                src="/images/feldspar-processing-unit.jpg"
                 alt="Amogh Minerals Processing Facility Hub"
                 width={800}
                 height={500}
@@ -112,7 +112,7 @@ export default function ProcessingUnitsSection() {
               {/* Unit Card Image Preview */}
               <div className="relative w-full h-44 sm:h-52 rounded-xl overflow-hidden mb-5 border border-[var(--border-hairline)]">
                 <Image
-                  src="/images/quartz-processing-unit.jpg"
+                  src="/images/quartz_powder_samples_showing_different_fineness_levels_for_various_industrial_applications.jpg"
                   alt="Quartz Processing & Beneficiation Line"
                   width={600}
                   height={350}
@@ -203,7 +203,7 @@ export default function ProcessingUnitsSection() {
               {/* Unit Card Image Preview */}
               <div className="relative w-full h-44 sm:h-52 rounded-xl overflow-hidden mb-5 border border-[var(--border-hairline)]">
                 <Image
-                  src="/images/feldspar-processing-unit.jpg"
+                  src="/images/e8e1aaabc694d587d93a0ad8fe860bb8.webp"
                   alt="Soda and Potash Feldspar Processing Unit"
                   width={600}
                   height={350}
