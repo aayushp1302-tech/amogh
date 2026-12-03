@@ -4,6 +4,7 @@ import { Plus_Jakarta_Sans, Syne, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeContext";
 import PageTopLoader from "@/components/PageTopLoader";
+import MobileBottomBar from "@/components/MobileBottomBar";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-sans",
@@ -121,6 +122,9 @@ export default function RootLayout({
             <PageTopLoader />
           </Suspense>
           {children}
+          <Suspense fallback={null}>
+            <MobileBottomBar />
+          </Suspense>
         </ThemeProvider>
       </body>
     </html>

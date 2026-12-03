@@ -11,7 +11,6 @@ import RfqCalculator from "@/components/RfqCalculator";
 import TrustVerification from "@/components/TrustVerification";
 import GeologicalMap from "@/components/GeologicalMap";
 import Footer from "@/components/Footer";
-import MobileBottomBar from "@/components/MobileBottomBar";
 
 export default function Home() {
   const [selectedMineralForCalc, setSelectedMineralForCalc] = useState<string>("quartz-snow-white");
@@ -38,7 +37,6 @@ export default function Home() {
         <GeologicalMap />
       </main>
       <Footer />
-      <MobileBottomBar />
     </div>
   );
 }

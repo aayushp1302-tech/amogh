@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import MobileBottomBar from "@/components/MobileBottomBar";
 import { motion, AnimatePresence } from "framer-motion";
 import { 
   MapPin, 
@@ -44,10 +43,32 @@ export default function ContactPage() {
     setErrorMessage("");
 
     try {
+      const searchParams = new URLSearchParams(window.location.search);
+      const nav = navigator as Navigator & {
+        userAgentData?: { platform?: string; mobile?: boolean };
+        connection?: { effectiveType?: string; downlink?: number };
+      };
+
+      const clientMeta = {
+        pageUrl: window.location.href,
+        referrer: document.referrer || "Direct Visit",
+        timezone: Intl.DateTimeFormat().resolvedOptions().timeZone || "",
+        language: navigator.language || "",
+        languages: navigator.languages?.join(", ") || "",
+        screen: `${window.screen.width}x${window.screen.height}`,
+        viewport: `${window.innerWidth}x${window.innerHeight}`,
+        platform: nav.userAgentData?.platform || navigator.platform || "",
+        isMobileHint: nav.userAgentData?.mobile ?? window.innerWidth < 768,
+        networkType: nav.connection?.effectiveType || "",
+        utmSource: searchParams.get("utm_source") || "",
+        utmMedium: searchParams.get("utm_medium") || "",
+        utmCampaign: searchParams.get("utm_campaign") || "",
+      };
+
       const res = await fetch("/api/inquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, clientMeta }),
       });
 
       const data = await res.json();
@@ -480,7 +501,6 @@ export default function ContactPage() {
       </main>
 
       <Footer />
-      <MobileBottomBar />
     </div>
   );
 }

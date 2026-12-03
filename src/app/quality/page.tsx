@@ -3,7 +3,6 @@
 import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import MobileBottomBar from "@/components/MobileBottomBar";
 import { 
   ShieldCheck, 
   FileSpreadsheet,
@@ -179,7 +178,6 @@ export default function QualityPage() {
       </main>
 
       <Footer />
-      <MobileBottomBar />
     </div>
   );
 }

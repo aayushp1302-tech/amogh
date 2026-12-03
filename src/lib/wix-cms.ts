@@ -252,6 +252,9 @@ export async function submitWixInquiry(inquiryData: {
   volume: string;
   deliveryLocation: string;
   specifications?: string;
+  clientIp?: string;
+  clientLocation?: string;
+  deviceInfo?: string;
 }): Promise<{ success: boolean; id?: string; error?: string }> {
   const apiKey = process.env.WIX_API_KEY;
   const siteId = process.env.WIX_SITE_ID;

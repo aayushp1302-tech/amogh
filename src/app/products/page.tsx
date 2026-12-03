@@ -4,7 +4,6 @@ import React, { useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import MobileBottomBar from "@/components/MobileBottomBar";
 import MineralCatalog from "@/components/MineralCatalog";
 import ProcessingUnitsSection from "@/components/ProcessingUnitsSection";
 import RfqCalculator from "@/components/RfqCalculator";
@@ -101,7 +100,6 @@ export default function ProductsPage() {
       </main>
 
       <Footer />
-      <MobileBottomBar />
     </div>
   );
 }

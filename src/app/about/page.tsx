@@ -4,7 +4,6 @@ import React from "react";
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import MobileBottomBar from "@/components/MobileBottomBar";
 import ClientShowcase from "@/components/ClientShowcase";
 import { 
   Building2, 
@@ -178,7 +177,6 @@ export default function AboutPage() {
       </main>
 
       <Footer />
-      <MobileBottomBar />
     </div>
   );
 }
